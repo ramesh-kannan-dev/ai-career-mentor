@@ -8,7 +8,7 @@ What makes this project different is the experience — instead of a typical for
 
 ## 🚀 Live Demo
 
-(Will add soon)
+👉 https://ai-career-mentor-jbt0.onrender.com
 
 ---
 
@@ -108,4 +108,7 @@ Ramesh Kannan
 
 ## ⭐ Note
 
-This is a learning project built to explore how career guidance systems can be implemented in a simple and interactive way.
+This project is live and accessible online. You can try it here:
+👉 https://ai-career-mentor-jbt0.onrender.com
+
+It was built as a learning project to explore how career guidance systems can be implemented in a simple and interactive way.
