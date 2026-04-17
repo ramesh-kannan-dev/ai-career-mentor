@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CAREER.EXE</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Mermaid.js for flowcharts -->
+    <script src="https://cdn.jsdelivr.net/npm/mermaid/dist/mermaid.min.js"></script>
+    <!-- jsPDF and html2canvas for PDF export -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+
+<body>
+    <div id="desktop">
+        <!-- Startup Dialog -->
+        <div id="startup-dialog" class="window dialog">
+            <div class="title-bar">
+                <span>SYSTEM.BOX</span>
+                <button class="close-btn" disabled>X</button>
+            </div>
+            <div class="window-content center-content">
+                <p>DO YOU WANT TO BECOME A TONY STARK?</p>
+                <button id="start-btn" class="classic-btn green-btn">YESS!</button>
+            </div>
+        </div>
+
+        <!-- Main Window (Hidden initially) -->
+        <div id="main-window" class="window main" style="display: none;">
+            <div class="title-bar">
+                <span>CAREER MENTOR - Retro Style</span>
+                <button id="close-main-btn" class="close-btn">X</button>
+            </div>
+
+            <div class="window-content app-layout">
+                <div id="chat-display" class="chat-container">
+                    <div class="message ai-message sys-message">
+                        <p>> SYSTEM INITIALIZED.</p>
+                        <p>> Welcome to CAREER MENTOR. I am your JARVIS(CS based).</p>
+                        <p>> Enter your current skills and target role below.</p>
+                    </div>
+                </div>
+
+                <div class="input-area">
+                    <textarea id="user-input"
+                        placeholder="e.g. I know Python, basic React. I want to be a Full-Stack Dev."></textarea>
+                    <button id="analyze-btn" class="classic-btn">ANALYZE</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Floating Export Button -->
+        <button id="export-pdf-btn" class="classic-btn floating-btn hidden">Print to PDF</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
